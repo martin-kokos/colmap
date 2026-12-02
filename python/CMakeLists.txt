@@ -33,6 +33,7 @@ elseif(CMAKE_CXX_COMPILER_ID STREQUAL "GNU" OR CMAKE_CXX_COMPILER_ID MATCHES ".*
 endif()
 
 find_package(colmap REQUIRED)
+find_package(SQLite3 REQUIRED)
 
 if(CCACHE_ENABLED)
     find_program(CCACHE ccache)
